@@ -1,0 +1,14 @@
+name = "booking-platform"
+compatibility_date = "2026-12-10"
+pages_build_output_dir = ".next"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "booking-platform-db"
+database_id = ""
+
+[observability]
+enabled = true
+
+[vars]
+PLATFORM_DOMAIN = "localhost:3000"

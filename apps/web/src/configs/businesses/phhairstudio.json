@@ -1,0 +1,15 @@
+{
+  "name": "PH Hair Studio",
+  "logo_url": null,
+  "primary_color": "#2563eb",
+  "secondary_color": "#dbeafe",
+  "whatsapp_number": "+2673114232",
+  "address": "iTowers, 3rd Western Commercial Road, CBD, Gaborone",
+  "city": "Gaborone",
+  "email": null,
+  "subdomain": "phhairstudio",
+  "description": "Flagship CBD hair studio with a 65-service menu and branded booking flow under your own domain.",
+  "currency": "BWP",
+  "timezone": "Africa/Gaborone",
+  "google_calendar_id": null
+}
